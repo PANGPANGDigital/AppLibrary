@@ -4,7 +4,8 @@
   "subtitle": "个人项目自签分发源",
   "description": "PANGPANGDigital 个人项目的 iOS / iPadOS 自签分发软件源，仅提供脱敏未签名安装包，不包含任何源码与受版权保护内容。",
   "sourceURL": "https://raw.githubusercontent.com/PANGPANGDigital/AppLibrary/main/apps.json",
-  "iconURL": "https://raw.githubusercontent.com/PANGPANGDigital/AppLibrary/main/icons/fnmusic.png",
+  "icon": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.2/fnmusic.png",
+  "iconURL": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.2/fnmusic.png",
   "apps": [
     {
       "name": "FnMusic",
@@ -16,7 +17,8 @@
       "versionDescription": "• 修复完整 YYYY-MM-DD / YYYY/MM/DD 发行日期字符串解析，恢复所有完整日期专辑年份显示\n• 修复曲目 year 为 0 或空字符串时无法回退至专辑年份的问题\n• 艺人「最新收录」改为依次按完整发行日期倒序、入库时间倒序、专辑名升序排列",
       "localizedDescription": "面向飞牛 NAS（fnOS）音乐服务的原生客户端，支持 iOS / iPadOS 26+，界面和交互参考 Apple Music，原生呈现 Liquid Glass、沉浸式歌词与队列、iPhone 横屏 3D Cover Flow 与系统音量同步。\n\n注意：本软件不包含、不内置、不提供任何受版权保护的音频内容，所有播放资源均来自用户个人 NAS 曲库。",
       "downloadURL": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.2/FnMusic-iOS-0.3.2-unsigned.ipa",
-      "iconURL": "https://raw.githubusercontent.com/PANGPANGDigital/AppLibrary/main/icons/fnmusic.png",
+      "icon": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.2/fnmusic.png",
+      "iconURL": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.2/fnmusic.png",
       "tintColor": "FA304C",
       "category": "entertainment",
       "size": 3767843,
