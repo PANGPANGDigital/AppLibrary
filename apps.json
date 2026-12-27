@@ -14,7 +14,7 @@
       "subtitle": "飞牛 fnOS 音乐播放器 · iOS / iPadOS",
       "version": "0.3.4",
       "versionDate": "2026-12-27T01:07:54Z",
-      "versionDescription": "• 三端接入原生 AirPlay 音频输出选择器，并修复 iPhone 切到 HomePod mini 无声的问题\n• 仅在全屏播放页 / 音量胶囊打开时压制系统音量 HUD，其他页面按侧边音量键正常显示\n• 播放/暂停/上下曲与喜欢图标新增按压弹性微光与 symbolEffect 平滑形变\n• 音质格式徽章支持点击查看完整规格弹窗，精简播放页右侧重复加歌单按钮",
+      "versionDescription": "• 接入原生 AirPlay，修复 HomePod mini 无声\n• 仅播放页/音量胶囊打开时隐藏系统音量条\n• 新增播放按钮弹性微光与图标切换动效\n• 音质徽章支持点击看详情，精简操作区",
       "localizedDescription": "面向飞牛 NAS（fnOS）音乐服务的原生客户端，支持 iOS / iPadOS 26+，界面和交互参考 Apple Music，原生呈现 Liquid Glass、沉浸式歌词与队列、iPhone 横屏 3D Cover Flow 与系统音量同步。\n\n注意：本软件不包含、不内置、不提供任何受版权保护的音频内容，所有播放资源均来自用户个人 NAS 曲库。",
       "downloadURL": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.4/FnMusic-iOS-0.3.4-unsigned.ipa",
       "icon": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.4/fnmusic.png",
@@ -26,7 +26,7 @@
         {
           "version": "0.3.4",
           "date": "2026-12-27T01:07:54Z",
-          "localizedDescription": "• 三端接入原生 AirPlay 音频输出选择器，并修复 iPhone 切到 HomePod mini 无声的问题\n• 仅在全屏播放页 / 音量胶囊打开时压制系统音量 HUD，其他页面按侧边音量键正常显示\n• 播放/暂停/上下曲与喜欢图标新增按压弹性微光与 symbolEffect 平滑形变\n• 音质格式徽章支持点击查看完整规格弹窗，精简播放页右侧重复加歌单按钮",
+          "localizedDescription": "• 接入原生 AirPlay，修复 HomePod mini 无声\n• 仅播放页/音量胶囊打开时隐藏系统音量条\n• 新增播放按钮弹性微光与图标切换动效\n• 音质徽章支持点击看详情，精简操作区",
           "downloadURL": "https://github.com/PANGPANGDigital/AppLibrary/releases/download/fnmusic-v0.3.4/FnMusic-iOS-0.3.4-unsigned.ipa",
           "size": 3823498,
           "minOSVersion": "26.0"
