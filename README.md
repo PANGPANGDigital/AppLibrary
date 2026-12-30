@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/PANGPANGDigital/AppLibrary/main/apps.json
 
 | 应用 | Bundle ID | 当前版本 | 最低系统 |
 | :--- | :--- | :---: | :---: |
-| **ClefMusic**（飞牛 fnOS 音乐播放器） | `com.ClefMusic.app` | `0.3.9` | iOS / iPadOS 26.0+ |
+| **ClefMusic**（飞牛 fnOS 音乐播放器） | `com.ClefMusic.app` | `0.3.10` | iOS / iPadOS 26.0+ |
 
 ## 安装与更新说明
 
